@@ -1,0 +1,58 @@
+{
+    "name":  "@xiaoheyiyan/ponytail-pro",
+    "version":  "5.0.0",
+    "description":  "Ponytail Pro: lazy senior dev mode with Windows-aware token and command guardrails.",
+    "keywords":  [
+                     "opencode-plugin",
+                     "opencode",
+                     "ponytail",
+                     "ponytail-pro",
+                     "windows",
+                     "powershell",
+                     "pi-package",
+                     "pi",
+                     "skills"
+                 ],
+    "license":  "MIT",
+    "author":  {
+                   "name":  "xiaoheyiyan",
+                   "url":  "https://github.com/xiaoheyiyan"
+               },
+    "homepage":  "https://github.com/xiaoheyiyan/ponytail-pro",
+    "repository":  {
+                       "type":  "git",
+                       "url":  "git+https://github.com/xiaoheyiyan/ponytail-pro.git"
+                   },
+    "bugs":  {
+                 "url":  "https://github.com/xiaoheyiyan/ponytail-pro/issues"
+             },
+    "main":  "./.opencode/plugins/ponytail-pro.mjs",
+    "exports":  {
+                    ".":  "./.opencode/plugins/ponytail-pro.mjs",
+                    "./plugin":  "./.opencode/plugins/ponytail-pro.mjs"
+                },
+    "files":  [
+                  "AGENTS.md",
+                  "hooks/",
+                  "skills/",
+                  ".opencode/",
+                  "pi-extension/",
+                  "assets/",
+                  "LICENSE",
+                  "NOTICE.md"
+              ],
+    "scripts":  {
+                    "test":  "node --test tests/*.test.js \u0026\u0026 npm test --prefix pi-extension"
+                },
+    "pi":  {
+               "extensions":  [
+                                  "./pi-extension/index.js"
+                              ],
+               "skills":  [
+                              "./skills"
+                          ]
+           },
+    "publishConfig":  {
+                          "access":  "public"
+                      }
+}

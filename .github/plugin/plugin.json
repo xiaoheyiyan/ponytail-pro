@@ -1,0 +1,24 @@
+{
+    "name":  "ponytail-pro",
+    "description":  "Ponytail Pro. Lazy senior dev mode plus Windows-aware guardrails for PowerShell, paths, encodings, retries, and token waste.",
+    "version":  "5.0.0",
+    "author":  {
+                   "name":  "xiaoheyiyan",
+                   "url":  "https://github.com/xiaoheyiyan"
+               },
+    "homepage":  "https://github.com/xiaoheyiyan/ponytail-pro",
+    "repository":  "https://github.com/xiaoheyiyan/ponytail-pro",
+    "license":  "MIT",
+    "keywords":  [
+                     "yagni",
+                     "minimalism",
+                     "code-review",
+                     "productivity",
+                     "windows",
+                     "powershell",
+                     "ponytail-pro"
+                 ],
+    "commands":  "commands/",
+    "skills":  "skills/",
+    "hooks":  "hooks/copilot-hooks.json"
+}

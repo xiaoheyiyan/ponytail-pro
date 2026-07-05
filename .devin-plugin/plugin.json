@@ -1,0 +1,13 @@
+{
+  "name": "ponytail",
+  "version": "4.8.4",
+  "description": "Lazy senior dev mode. Forces the simplest, shortest solution that actually works: YAGNI, stdlib first, no unrequested abstractions.",
+  "author": {
+    "name": "xiaoheyiyan",
+    "url": "https://github.com/xiaoheyiyan"
+  },
+  "homepage": "https://github.com/xiaoheyiyan/ponytail-pro",
+  "repository": "https://github.com/xiaoheyiyan/ponytail-pro",
+  "license": "MIT",
+  "keywords": ["yagni", "minimalism", "code-review", "productivity"]
+}

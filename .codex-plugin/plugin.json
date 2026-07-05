@@ -1,0 +1,40 @@
+{
+    "name":  "ponytail-pro",
+    "version":  "5.0.0",
+    "description":  "Ponytail Pro. Lazy senior dev mode plus Windows-aware guardrails for PowerShell, paths, encodings, retries, and token waste.",
+    "author":  {
+                   "name":  "xiaoheyiyan",
+                   "url":  "https://github.com/xiaoheyiyan"
+               },
+    "homepage":  "https://github.com/xiaoheyiyan/ponytail-pro",
+    "repository":  "https://github.com/xiaoheyiyan/ponytail-pro",
+    "license":  "MIT",
+    "keywords":  [
+                     "yagni",
+                     "minimalism",
+                     "code-review",
+                     "productivity"
+                 ],
+    "skills":  "./skills/",
+    "hooks":  "./hooks/claude-codex-hooks.json",
+    "interface":  {
+                      "displayName":  "Ponytail Pro",
+                      "shortDescription":  "Windows-aware lazy senior developer mode",
+                      "longDescription":  "Prefer YAGNI, the standard library, native platform features, and the smallest correct implementation while avoiding Windows command, path, encoding, retry, and token traps.",
+                      "developerName":  "xiaoheyiyan",
+                      "category":  "Productivity",
+                      "capabilities":  [
+                                           "Instructions",
+                                           "Lifecycle hooks"
+                                       ],
+                      "websiteURL":  "https://github.com/xiaoheyiyan/ponytail-pro",
+                      "defaultPrompt":  [
+                                            "Use Ponytail Pro mode for this task.",
+                                            "Review this diff for over-engineering.",
+                                            "Find the smallest correct Windows-safe implementation."
+                                        ],
+                      "brandColor":  "#111111",
+                      "composerIcon":  "./assets/logo.png",
+                      "logo":  "./assets/logo.png"
+                  }
+}

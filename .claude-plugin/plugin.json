@@ -1,0 +1,10 @@
+{
+    "name":  "ponytail-pro",
+    "version":  "5.0.0",
+    "description":  "Ponytail Pro. Lazy senior dev mode plus Windows-aware guardrails for PowerShell, paths, encodings, retries, and token waste.",
+    "author":  {
+                   "name":  "xiaoheyiyan",
+                   "url":  "https://github.com/xiaoheyiyan"
+               },
+    "hooks":  "./hooks/claude-codex-hooks.json"
+}

@@ -1,0 +1,21 @@
+{
+    "name":  "ponytail-pro",
+    "interface":  {
+                      "displayName":  "Ponytail Pro"
+                  },
+    "plugins":  [
+                    {
+                        "name":  "ponytail-pro",
+                        "source":  {
+                                       "source":  "url",
+                                       "url":  "https://github.com/xiaoheyiyan/ponytail-pro.git",
+                                       "ref":  "main"
+                                   },
+                        "policy":  {
+                                       "installation":  "AVAILABLE",
+                                       "authentication":  "ON_INSTALL"
+                                   },
+                        "category":  "Productivity"
+                    }
+                ]
+}
